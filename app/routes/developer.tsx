@@ -3,14 +3,28 @@ import { Footer } from "~/components/footer";
 import { Navbar } from "~/components/navbar";
 
 export function meta({ }: Route.MetaArgs) {
+  const title = "Informasi Pengembang - SMK Telkom Jakarta";
+  const description =
+    "Profil pengembang dan latar belakang pembuatan sistem Saluran Pelaporan SMK Telkom Jakarta.";
+  const url = "https://whistleblower.rakarizqi-cv.workers.dev/developer";
+  const image = "https://whistleblower.rakarizqi-cv.workers.dev/developer.png";
+
   return [
-    { title: "Informasi Pengembang - SMK Telkom Jakarta" },
-    {
-      name: "description",
-      content:
-        "Profil pengembang dan latar belakang pembuatan sistem Saluran Pelaporan SMK Telkom Jakarta.",
-    },
-    { name: "robots", content: "noindex, nofollow" },
+    { title },
+    { name: "description", content: description },
+    { name: "robots", content: "index, follow" },
+    { property: "og:site_name", content: "SMK Telkom Jakarta" },
+    { property: "og:locale", content: "id_ID" },
+    { property: "og:type", content: "profile" },
+    { property: "og:title", content: title },
+    { property: "og:description", content: description },
+    { property: "og:url", content: url },
+    { property: "og:image", content: image },
+    { property: "og:image:alt", content: "Raka Rizqi A.S - Profil Pengembang" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: title },
+    { name: "twitter:description", content: description },
+    { name: "twitter:image", content: image },
   ];
 }
 

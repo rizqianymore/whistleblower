@@ -15,18 +15,25 @@ export function meta({ }: Route.MetaArgs) {
   const title = "Saluran Pelaporan & Whistleblower - SMK Telkom Jakarta";
   const description =
     "Saluran pelaporan resmi SMK Telkom Jakarta bagi siswa, guru, dan staf untuk melaporkan pelanggaran, perundungan, atau kerusakan fasilitas secara aman.";
+  const url = "https://whistleblower.rakarizqi-cv.workers.dev";
+  const image = `${url}/hero-students.png`;
 
   return [
     { title },
     { name: "description", content: description },
     { name: "robots", content: "index, follow" },
+    { property: "og:site_name", content: "SMK Telkom Jakarta" },
+    { property: "og:locale", content: "id_ID" },
     { property: "og:type", content: "website" },
     { property: "og:title", content: title },
     { property: "og:description", content: description },
-    { property: "og:image", content: "/hero-students.png" },
+    { property: "og:url", content: url },
+    { property: "og:image", content: image },
+    { property: "og:image:alt", content: "Ilustrasi Siswa SMK Telkom Jakarta" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },
+    { name: "twitter:image", content: image },
   ];
 }
 

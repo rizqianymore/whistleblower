@@ -59,14 +59,28 @@ import {
 import { TooltipProvider } from "~/components/ui/tooltip";
 
 export function meta({}: Route.MetaArgs) {
+  const title = "Portal Staf - SMK Telkom Jakarta";
+  const description =
+    "Portal internal tim pengawas SMK Telkom Jakarta untuk meninjau dan menindaklanjuti laporan masuk.";
+  const url = "https://whistleblower.rakarizqi-cv.workers.dev/staff";
+  const image = "https://whistleblower.rakarizqi-cv.workers.dev/telkomschools-jkt.png";
+
   return [
-    { title: "Portal Staf - SMK Telkom Jakarta" },
-    {
-      name: "description",
-      content:
-        "Portal internal tim pengawas SMK Telkom Jakarta untuk meninjau dan menindaklanjuti laporan masuk.",
-    },
+    { title },
+    { name: "description", content: description },
     { name: "robots", content: "noindex, nofollow" },
+    { property: "og:site_name", content: "SMK Telkom Jakarta" },
+    { property: "og:locale", content: "id_ID" },
+    { property: "og:type", content: "website" },
+    { property: "og:title", content: title },
+    { property: "og:description", content: description },
+    { property: "og:url", content: url },
+    { property: "og:image", content: image },
+    { property: "og:image:alt", content: "Portal Staf SMK Telkom Jakarta" },
+    { name: "twitter:card", content: "summary" },
+    { name: "twitter:title", content: title },
+    { name: "twitter:description", content: description },
+    { name: "twitter:image", content: image },
   ];
 }
 
